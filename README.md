@@ -10,18 +10,18 @@
 
 | 폴더 | 실습 내용 |
 |---|---|
-| labs_y1oo5b/1_class_object_실습.py | • 학생, 통장, 미니 챗봇 클래스<br>• 챗봇 두 개의 대화 기록이 섞이지 않는지 확인 |
-| labs_y1oo5b/2_생성자소멸자_실습.py | • 정삼각형 넓이, 연결 시작과 종료를 알리는 가짜 API 클라이언트<br>• 인사말 기본값과 작별 인사가 있는 챗봇 v2 |
-| labs_y1oo5b/class_object_복습테스트.py | • 상품, 포인트 카드, 할 일 목록 클래스<br>• 클래스 변수로 봇 수와 전체 메시지 수 세기, 계좌 이체 은행<br>• 문제마다 자동 채점 assert |
-| labs_y1oo5b/생성자소멸자_복습학습지.py | • 직사각형, DB 연결 흉내, 게임 캐릭터<br>• 접속자 수를 생성자와 소멸자로 세는 세션, 파일을 안전하게 닫는 로거(`with` 지원)<br>• 문제마다 자동 채점 |
-| labs_y1oo5b/3_접근제어_실습.py | • 점수를 private로 숨긴 학생, API 키를 가리는 클라이언트<br>• 기록을 최근 3개만 남기고 복사본만 내주는 챗봇 v3 |
-| labs_y1oo5b/employee_payroll_01.py | • 사원이 급여 객체를 속성으로 갖는(has-a) 급여 명세서 |
-| labs_y1oo5b/employee_payroll_history.py | • 사원마다 근무 이력 여러 건(1:N)을 붙여 경력 합산 |
-| labs_y1oo5b/상속_실습.py | • 자동차와 오토바이, API 클라이언트 중복을 부모 클래스로 묶기<br>• 번역봇과 요약봇, 게임 객체 상속 구조와 부품 조립(구성)으로 만든 캐릭터 |
-| labs_y1oo5b/다형성_실습.py | • 도형 넓이를 for 문 하나로<br>• if 없이 여러 AI 클라이언트에 같은 질문을 던지는 라우터, 봇 매니저 |
-| labs_y1oo5b/상속_과제.py | • 속성 상성, 레벨 업, 아이템 드롭과 강화가 있는 RPG 전투<br>• 화염검과 물의 창으로 보스전 턴 수 비교 |
-| labs_y1oo5b/실습_결제수단정산.py | • 결제 수단별 if 문을 다형성으로 리팩터링, 포인트 결제를 반복문 수정 없이 추가<br>• `fee()`를 빼먹은 상품권 결제가 정산할 때야 `NotImplementedError`로 터지는 것 확인, `abc.ABC` 버전 부모 클래스 |
-| labs_y1oo5b/Company_management.py | • 회사, 부서, 사원, 근무 이력, 급여 다섯 클래스로 사원 현황 보고서 |
+| 1_class_object/1_class_object_실습.py | • 학생, 통장, 미니 챗봇 클래스<br>• 챗봇 두 개의 대화 기록이 섞이지 않는지 확인 |
+| 1_class_object/class_object_복습테스트.py | • 상품, 포인트 카드, 할 일 목록 클래스<br>• 클래스 변수로 봇 수와 전체 메시지 수 세기, 계좌 이체 은행<br>• 문제마다 자동 채점 assert |
+| 2_constructor_destructor/2_생성자소멸자_실습.py | • 정삼각형 넓이, 연결 시작과 종료를 알리는 가짜 API 클라이언트<br>• 인사말 기본값과 작별 인사가 있는 챗봇 v2 |
+| 2_constructor_destructor/생성자소멸자_복습학습지.py | • 직사각형, DB 연결 흉내, 게임 캐릭터<br>• 접속자 수를 생성자와 소멸자로 세는 세션, 파일을 안전하게 닫는 로거(`with` 지원)<br>• 문제마다 자동 채점 |
+| 3_access_control/3_접근제어_실습.py | • 점수를 private로 숨긴 학생, API 키를 가리는 클라이언트<br>• 기록을 최근 3개만 남기고 복사본만 내주는 챗봇 v3 |
+| 4_composition_payroll/employee_payroll_01.py | • 사원이 급여 객체를 속성으로 갖는(has-a) 급여 명세서 |
+| 4_composition_payroll/employee_payroll_history.py | • 사원마다 근무 이력 여러 건(1:N)을 붙여 경력 합산 |
+| 4_composition_payroll/Company_management.py | • 회사, 부서, 사원, 근무 이력, 급여 다섯 클래스로 사원 현황 보고서 |
+| 5_inheritance/상속_실습.py | • 자동차와 오토바이, API 클라이언트 중복을 부모 클래스로 묶기<br>• 번역봇과 요약봇, 게임 객체 상속 구조와 부품 조립(구성)으로 만든 캐릭터 |
+| 5_inheritance/상속_과제.py | • 속성 상성, 레벨 업, 아이템 드롭과 강화가 있는 RPG 전투<br>• 화염검과 물의 창으로 보스전 턴 수 비교 |
+| 6_polymorphism/다형성_실습.py | • 도형 넓이를 for 문 하나로<br>• if 없이 여러 AI 클라이언트에 같은 질문을 던지는 라우터, 봇 매니저 |
+| 6_polymorphism/실습_결제수단정산.py | • 결제 수단별 if 문을 다형성으로 리팩터링, 포인트 결제를 반복문 수정 없이 추가<br>• `fee()`를 빼먹은 상품권 결제가 정산할 때야 `NotImplementedError`로 터지는 것 확인, `abc.ABC` 버전 부모 클래스 |
 
 강의 노트북은 강사님 설명 위에 답을 채운 것이라 올리지 않고, 끝의 실습 과제 셀만 `.py`로 옮김. 자동 채점 셀은 원본 그대로 둠.
 
@@ -234,8 +234,8 @@ Weapon, Monster, Character는 그대로.
 ## 실행 방법
 
 ```powershell
-cd labs_y1oo5b
-python 1_class_object_실습.py        # 다른 파일도 같은 방법
+cd 1_class_object
+python 1_class_object_실습.py        # 다른 폴더, 파일도 같은 방법
 ```
 
 - 표준 라이브러리만 써서 따로 설치할 것이 없음.
